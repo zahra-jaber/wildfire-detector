@@ -151,6 +151,48 @@ python train_classifier.py
 - **Activation**: Softmax for probability distribution
 - **Training Dataset**: Kaggle Wildfire Prediction Dataset
 
+## Dataset
+
+### Training Dataset Information
+
+The model is trained on the **Wildfire Prediction Dataset** containing approximately 24,000 images.
+
+**Dataset Structure:**
+```
+datasets_detec/
+├── Data/
+│   ├── Train_Data/
+│   │   ├── Fire/          # Images with fire
+│   │   └── Non_Fire/      # Images without fire
+│   └── Test_Data/
+│       ├── Fire/
+│       └── Non_Fire/
+```
+
+### Dataset Download
+
+Due to size constraints (several GB), the dataset is **not included** in this repository.
+
+**Option 1: Kaggle Dataset (Recommended)**
+- Source: [Wildfire Prediction Dataset on Kaggle](https://www.kaggle.com/datasets/abdelghaniaaba/wildfire-prediction-dataset)
+- Direct download from Kaggle
+- Or use Kaggle API:
+```bash
+kaggle datasets download -d abdelghaniaaba/wildfire-prediction-dataset
+unzip wildfire-prediction-dataset.zip -d datasets_detec/
+```
+
+**Option 2: Alternative Sources**
+- Google Drive: [Contact repository maintainer for link]
+- Custom dataset: You can use your own wildfire images following the same structure
+
+### Dataset Preparation
+
+After downloading:
+1. Extract the dataset to the project root directory
+2. Ensure the structure matches: `datasets_detec/Data/Train_Data/` and `Test_Data/`
+3. Run the training script: `python train_classifier.py`
+
 ### Image Preprocessing Pipeline
 
 ```python
